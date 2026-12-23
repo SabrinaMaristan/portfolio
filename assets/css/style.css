@@ -1,0 +1,171 @@
+:root
+{
+  --agua: #0a2e52;
+  --hondo: #0a2538;
+  --crema: #f6edd3;
+  --farol: #ffb454;
+  --fs: "Fraunces", Georgia, serif;
+  --sans: "Figtree", system-ui, sans-serif;
+}
+
+*
+{
+  box-sizing: border-box;
+}
+
+html
+{
+  scroll-behavior: smooth;
+}
+
+body
+{
+  margin: 0;
+  background: var(--hondo);
+  color: var(--crema);
+  font-family: var(--sans);
+  line-height: 1.6;
+}
+
+/* "marco" del estanque: todo lo de adentro se posiciona respecto a él */
+.hero
+{
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--agua);
+}
+
+/* el canvas ocupa todo el hero y queda de fondo */
+#pond
+{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+nav
+{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 1.6rem;
+  justify-content: flex-end;
+  padding: calc(env(safe-area-inset-top, 0px) + 1.25rem) 5vw 0;
+}
+
+a
+{
+  color: inherit;
+  text-decoration: none;
+}
+
+nav a
+{
+  font-size: 1rem;
+  text-shadow: 0 1px 8px rgba(0, 20, 40, .6);
+}
+
+a:hover
+{
+  color: var(--farol);
+}
+
+a:focus-visible
+{
+  outline: 2px solid var(--farol);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* pointer-events: none  deja que los clics atraviesen el texto y lleguen al agua */
+.title
+{
+  position: absolute;
+  left: 5vw;
+  right: 5vw;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 11vh);
+  pointer-events: none;
+}
+
+h1
+{
+  margin: 0;
+  font: 300 clamp(3.4rem, 14vw, 11rem)/.9 var(--fs);
+  letter-spacing: -.035em;
+  text-shadow: 0 4px 40px rgba(0, 25, 50, .55);
+}
+
+.title p
+{
+  margin: 1.2rem 0 0;
+  font: italic 300 clamp(1.1rem, 2.6vw, 1.7rem)/1.3 var(--fs);
+  opacity: .92;
+  text-shadow: 0 2px 14px rgba(0, 25, 50, .7);
+}
+
+.hint
+{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 1.4rem);
+  text-align: center;
+  font-size: .9rem;
+  opacity: .75;
+  pointer-events: none;
+  transition: opacity .6s;
+}
+
+.hint.off
+{
+  opacity: 0;
+}
+
+section.c
+{
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 0;
+}
+
+section.c:last-of-type
+{
+  padding-bottom: 7rem;
+}
+
+h2
+{
+  font: 300 clamp(2rem, 5vw, 3rem)/1.1 var(--fs);
+  margin: 0 0 1.5rem;
+}
+
+.row
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid rgba(246, 237, 211, .18);
+}
+
+.row b
+{
+  font: 500 1.15rem var(--fs);
+}
+
+.row span
+{
+  opacity: .7;
+}
+
+.mail
+{
+  font: italic 300 clamp(1.4rem, 4vw, 2.1rem) var(--fs);
+  border-bottom: 1px solid var(--farol);
+}
