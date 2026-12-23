@@ -274,7 +274,7 @@ aplicarIdioma();
         {
           // atan2(dy, dx) devuelve el ángulo de la dirección que va de (this) a (miga).
           ta = Math.atan2(bf.y - this.y, bf.x - this.x);
-          fast = 2.1;
+          fast = 1.9;
 
           // si está a menos de un "cuerpo" de distancia, come.
           if (bd < this.s)
@@ -288,7 +288,7 @@ aplicarIdioma();
         {
           // misma fórmula pero con los puntos al revés: apunta en dirección CONTRARIA al cursor.
           ta = Math.atan2(this.y - ptr.y, this.x - ptr.x);
-          fast = 1.9;
+          fast = 2.1;
         }
 
         // PRIORIDAD 3: sin comida ni cursor, vaga sin rumbo.
