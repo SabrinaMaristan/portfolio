@@ -1,77 +1,82 @@
-# Portafolio web
+[Leer en español](README.es.md)
 
-Portafolio web con un **estanque interactivo** de inicio: peces koi que nadan solos, un patito que sigue tu cursor, ondas en el agua, faroles y pétalos. Al hacer clic o tocar el agua caen migas y los peces van a comérselas. Está hecho con HTML, CSS y JavaScript.
+# Web portfolio
 
-## Estructura
+A web portfolio that opens with an **interactive pond**: koi fish swimming on their own, a duckling that follows your cursor, ripples on the water, lanterns and petals. Click or tap the water to drop crumbs and the fish will go and eat them. Built with HTML, CSS and JavaScript.
+
+## Structure
 
 ```
 sabri/
 ├── index.html
 ├── README.md
+├── README.es.md
 └── assets/
     ├── css/style.css
     └── js/main.js
 ```
 
-## Ver el sitio en tu computador
+## Running the site on your computer
 
-- **Doble clic en `index.html`**: funciona.
-- **Con un servidor local** (recomendado, es lo más parecido a GitHub Pages). Abre una terminal en esta carpeta y escribe:
+- **Double-click `index.html`**: it works.
+- **With a local server** (recommended, as it's the closest to GitHub Pages). Open a terminal in this folder and run:
   - Windows: `py -m http.server 8000`
   - Mac / Linux: `python3 -m http.server 8000`
 
-  Luego abre <http://localhost:8000> en el navegador.
+  Then open <http://localhost:8000> in your browser.
 
-Necesitas internet para cargar las tipografías de Google Fonts.
+You need an internet connection to load the Google Fonts.
 
-## Publicar en GitHub Pages
+## Publishing on GitHub Pages
 
-1. Sube la carpeta al repositorio (por ejemplo `portafolio`).
-2. En GitHub: **Settings → Pages**, rama `main`, carpeta `/ (root)`.
-3. Tu página queda en `https://TU-USUARIO.github.io/portafolio/sabri/`.
+1. Upload the folder to the repository (for example, `portafolio`).
+2. On GitHub: **Settings → Pages**, branch `main`, folder `/ (root)`.
+3. Your page will be at `https://YOUR-USERNAME.github.io/portafolio/sabri/`.
 
-Todas las rutas son relativas (`assets/...`), así que funciona dentro de una subcarpeta sin cambiar nada.
+All paths are relative (`assets/...`), so it works inside a subfolder without any changes.
 
-## Idiomas
+## Languages
 
-La página detecta el idioma del navegador (español si empieza con «es», inglés en cualquier otro caso) y tiene un botón **EN / ES** en el menú. Recuerda la elección de cada persona.
+The page detects the browser language (Spanish if it starts with "es", English otherwise) and has an **EN / ES** button in the menu. It remembers each visitor's choice.
 
-Los textos en los dos idiomas están en el bloque `TEXTOS` de `assets/js/main.js`. **Edita ahí tus textos**: lo que escribas dentro de `index.html` es solo el respaldo mientras carga la página, y se reemplaza por lo que diga `TEXTOS`.
+The texts in both languages are in the `TEXTOS` block in `assets/js/main.js`. **Edit your texts there**: whatever you write inside `index.html` is only a fallback while the page loads, and it gets replaced by the content of `TEXTOS`.
 
-Para agregar una frase bajo tu nombre: en `index.html`, dentro de `<div class="title">`, agrega `<p data-i18n="frase"></p>` y en `TEXTOS` (en `es` y en `en`) agrega `frase: 'tu texto'`.
+To add a line under your name: in `index.html`, inside `<div class="title">`, add `<p data-i18n="frase"></p>`, and in `TEXTOS` (in both `es` and `en`) add `frase: 'your text'`.
 
-## Personalizar
+## Customizing
 
-| Quiero cambiar... | Dónde |
+| I want to change... | Where |
 | --- | --- |
-| Mi nombre | `<h1>` y `<title>` en `index.html` |
-| Proyectos, «Sobre mí» y demás textos | Bloque `TEXTOS` en `assets/js/main.js` |
-| Mi correo | Enlace `.mail` en `index.html` |
-| Colores del sitio | Variables de `:root` en `assets/css/style.css` |
-| Cantidad de peces | El número `6` en `for (let i = 0; i < 6; i++)` de la sección Peces |
-| Colores de los peces | La lista `PAL` |
-| Forma del pez | La lista `prof` |
-| Qué tan rápido nadan | `this.v` en el constructor de `Fish` |
+| My name | `<h1>` and `<title>` in `index.html` |
+| Projects, "About me" and other texts | `TEXTOS` block in `assets/js/main.js` |
+| My email | `.mail` link in `index.html` |
+| Site colors | `:root` variables in `assets/css/style.css` |
+| Number of fish | The number `6` in `for (let i = 0; i < 6; i++)` in the fish section (`PECES`) |
+| Fish colors | The `PAL` list |
+| Fish shape | The `prof` list |
+| Swimming speed | `this.v` in the `Fish` constructor |
 
-## Conceptos de matemática que usa
+## Math concepts used
 
-| Concepto | Para qué sirve aquí |
+| Concept | What it does here |
 | --- | --- |
-| `Math.sin` / `Math.cos` | Movimientos que van y vienen (luces, pato, faroles, ondulación de los peces) |
-| `Math.atan2(dy, dx)` | Calcular el ángulo hacia un objetivo (comida, cursor) |
-| `Math.hypot(dx, dy)` | Distancia entre dos puntos (Pitágoras) |
-| Normalizar ángulos | Girar por el camino corto y no dar vueltas de más |
-| Interpolación (lerp) | Suavizar giros y movimientos: acercarse una fracción cada cuadro |
-| Vector perpendicular `(-sin, cos)` | Dibujar los lados del pez y desplazar segmentos |
-| Decaimiento exponencial `a *= .975` | Desvanecer las ondas |
-| Operador `%` | Hacer algo cada cierto número de cuadros |
+| `Math.sin` / `Math.cos` | Back-and-forth motion (lights, duck, lanterns, fish undulation) |
+| `Math.atan2(dy, dx)` | Finds the angle towards a target (food, cursor) |
+| `Math.hypot(dx, dy)` | Distance between two points (Pythagoras) |
+| Angle normalization | Turning the short way instead of going all the way around |
+| Interpolation (lerp) | Smooths turns and movement by closing a fraction of the gap each frame |
+| Perpendicular vector `(-sin, cos)` | Draws the sides of the fish and offsets its segments |
+| Exponential decay `a *= .975` | Fades out the ripples |
+| `%` operator | Does something every certain number of frames |
 
-## Accesibilidad
+## Accessibility
 
-- Respeta la preferencia del sistema de **reducir movimiento**.
-- La animación se pausa cuando el estanque no está a la vista.
-- El canvas está oculto para lectores de pantalla; el contenido real es texto normal.
+- Respects the system's **reduced motion** preference.
+- The animation pauses when the pond is out of view.
+- The canvas is hidden from screen readers; the actual content is regular text.
 
-## Créditos
+## Credits
 
-Idea inspirada en un video de Instagram sobre un portafolio con forma de estanque. Todo el código y los dibujos de este proyecto están hechos desde cero.
+## Credits
+
+Idea inspired by an Instagram video about a pond-shaped portfolio. The code and drawings were made from scratch, with some help from Claude on the documentation and the more complex math.
