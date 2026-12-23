@@ -193,7 +193,7 @@ aplicarIdioma();
     hero.addEventListener('pointerdown', e =>
     {
       // si tocó un enlace del menú, no tiro comida.
-      if (e.target.closest('a'))
+      if (e.target.closest('a, button'))
       {
         return;
       }
