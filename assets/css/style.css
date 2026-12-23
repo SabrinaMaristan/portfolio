@@ -90,7 +90,24 @@ a:focus-visible
   left: 5vw;
   right: 5vw;
   bottom: calc(env(safe-area-inset-bottom, 0px) + 11vh);
+  width: fit-content;   /* la caja mide lo que mide el texto */
+  max-width: 90vw;
+  isolation: isolate;   /* mantiene el blur detrás de las letras y delante del agua */
   pointer-events: none;
+}
+
+.title::before
+{
+  content: "";
+  position: absolute;
+  inset: -2rem -3rem;   /* cuánto sobresale alrededor del texto */
+  z-index: -1;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(5px);
+
+  /* la máscara desvanece los bordes */
+  -webkit-mask-image: radial-gradient(closest-side, #000 65%, transparent);
+  mask-image: radial-gradient(closest-side, #000 65%, transparent);
 }
 
 h1

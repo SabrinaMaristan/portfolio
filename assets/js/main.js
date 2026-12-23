@@ -9,9 +9,9 @@ const TEXTOS =
     h_proy: 'Proyectos', h_sobre: 'Sobre mí', h_cont: 'Contacto',
     p1: 'Proyecto uno', p2: 'Proyecto dos', p3: 'Proyecto tres',
     linea: 'Una línea sobre qué es y qué hiciste.',
-    sobre: 'Escribe aquí dos o tres frases sobre quién eres y qué te gusta crear.',
+    sobre: 'Soy estudiante de Tecnologías de la Información con un gran interés en el desarrollo de software, la resolución de problemas y el aprendizaje continuo. Tengo experiencia en proyectos académicos de desarrollo web, programación, gestión de bases de datos y entornos de servidores. Desde 2025 también trabajo por proyecto como diseñadora gráfica para Garden Club Paysandú, creando afiches y materiales digitales para eventos y comunicación institucional. Motivada y adaptable, con ganas de aportar a proyectos innovadores mientras amplío mis habilidades técnicas y profesionales.',
     hint: 'Toca el agua para alimentar a los peces.',
-    subtitulo: 'Diseñadora y desarrolladora web'
+    subtitulo: 'Estudiante de TI | Desarrolladora web y diseñadora gráfica'
   },
   en:
   {
@@ -19,9 +19,9 @@ const TEXTOS =
     h_proy: 'Projects', h_sobre: 'About me', h_cont: 'Contact',
     p1: 'Project one', p2: 'Project two', p3: 'Project three',
     linea: 'One line about what it is and what you did.',
-    sobre: 'Write two or three sentences here about who you are and what you like to make.',
+    sobre: 'I am an Information Technology student with a strong interest in software development, problem solving and continuous learning. Experience in academic projects involving web development, programming, database management and server environments. Since 2025, I have also worked as a project-based graphic designer for Garden Club Paysandú, creating posters and digital materials for events and institutional communications. Motivated and adaptable, eager to contribute to innovative projects while expanding technical and professional skills.',
     hint: 'Tap the water to feed the fish.',
-    subtitulo: 'Designer and Web developer'
+    subtitulo: 'IT Student | Web Developer & Graphic Designer'
   }
 };
 
@@ -274,7 +274,7 @@ aplicarIdioma();
         {
           // atan2(dy, dx) devuelve el ángulo de la dirección que va de (this) a (miga).
           ta = Math.atan2(bf.y - this.y, bf.x - this.x);
-          fast = 1.3;
+          fast = 1.5;
 
           // si está a menos de un "cuerpo" de distancia, come.
           if (bd < this.s)
@@ -288,7 +288,7 @@ aplicarIdioma();
         {
           // misma fórmula pero con los puntos al revés: apunta en dirección CONTRARIA al cursor.
           ta = Math.atan2(this.y - ptr.y, this.x - ptr.x);
-          fast = 1.2;
+          fast = 1.4;
         }
 
         // PRIORIDAD 3: sin comida ni cursor, vaga sin rumbo.
