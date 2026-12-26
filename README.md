@@ -7,7 +7,7 @@
 ## About me
 I'm **Sabrina Maristán**; an Information Technology student with a strong interest in software development, problem solving and continuous learning. Experience in academic projects involving web development, programming, database management and server environments. Motivated and adaptable, eager to contribute to innovative projects while expanding technical and professional skills.
 
- ### ***SKILLS***
+ #### ***SKILLS***
 
   - **Programming languages:** Java, JavaScript, Python, PHP, Ruby, SQL
   - **Web development:** HTML, CSS, Bootstrap, React, Node.js
@@ -17,7 +17,7 @@ I'm **Sabrina Maristán**; an Information Technology student with a strong inter
   - *Soft skills:* teamwork, analytical thinking, effective communication, adaptability, continuous learning, problem solving
 
 
- ### ***Languages:*** 
+ #### ***LANGUAGES*** 
   - **Spanish:** native 
   - **English:** advance (C1)
 
@@ -25,5 +25,5 @@ I'm **Sabrina Maristán**; an Information Technology student with a strong inter
 
 - Email: [sabrinamaristan1696@gmail.com](mailto:sabrinamaristan1696@gmail.com)
 - LinkedIn: [Sabrina Maristan](https://www.linkedin.com/in/sabrina-maristan-67474a455/)
-- Portfolio: [sabrinamaristan.github.io/portfolio](https://sabrinamaristan.github.io/portfolio/)
-
+- **Portfolio:** [sabrinamaristan.github.io/portfolio](https://sabrinamaristan.github.io/portfolio/)<br>
+  <sub>Portfolio docs: [Español](https://github.com/SabrinaMaristan/portfolio/blob/main/docs/README.es.md) | [English](https://github.com/SabrinaMaristan/portfolio/blob/main/docs/README.en.md)</sub>

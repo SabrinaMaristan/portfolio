@@ -16,7 +16,8 @@ portfolio/
 │   └── js/main.js
 └── docs/
     ├── README.es.md           (este archivo)
-    └── README.en.md
+    ├── README.en.md
+    └── img/portfolio-banner.svg
 ```
 
 ## Ver el sitio en tu computador
