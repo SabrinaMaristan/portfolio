@@ -1,4 +1,5 @@
-[Read in English](README.md)
+[Volver](../README.md)
+[Read in English](README.en.md)
 
 # Portafolio web
 
@@ -7,19 +8,21 @@ Portafolio web con un **estanque interactivo** de inicio: peces koi que nadan so
 ## Estructura
 
 ```
-sabri/
+portfolio/
 ├── index.html
-├── README.md
-├── README.es.md
-└── assets/
-    ├── css/style.css
-    └── js/main.js
+├── README.md                  (mi presentación)
+├── assets/
+│   ├── css/style.css
+│   └── js/main.js
+└── docs/
+    ├── README.es.md           (este archivo)
+    └── README.en.md
 ```
 
 ## Ver el sitio en tu computador
 
 - **Doble clic en `index.html`**: funciona.
-- **Con un servidor local** (recomendado, es lo más parecido a GitHub Pages). Abre una terminal en esta carpeta y escribe:
+- **Con un servidor local** (recomendado, es lo más parecido a GitHub Pages). Abre una terminal en la carpeta donde está `index.html` y escribe:
   - Windows: `py -m http.server 8000`
   - Mac / Linux: `python3 -m http.server 8000`
 
@@ -31,7 +34,7 @@ Necesitas internet para cargar las tipografías de Google Fonts.
 
 1. Sube la carpeta al repositorio (por ejemplo `portafolio`).
 2. En GitHub: **Settings → Pages**, rama `main`, carpeta `/ (root)`.
-3. Tu página queda en `https://TU-USUARIO.github.io/portafolio/sabri/`.
+3. Tu página queda en `https://TU-USUARIO.github.io/portafolio/`.
 
 Todas las rutas son relativas (`assets/...`), así que funciona dentro de una subcarpeta sin cambiar nada.
 

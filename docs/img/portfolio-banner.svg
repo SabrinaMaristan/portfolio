@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" role="img" aria-label="My portfolio is an interactive pond. Dive in and feed the fish.">
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2e52"/>
+      <stop offset=".55" stop-color="#12607f"/>
+      <stop offset="1" stop-color="#0c3a4c"/>
+    </linearGradient>
+    <radialGradient id="calido" cx=".08" cy="1.05" r=".75">
+      <stop offset="0" stop-color="#ffa032" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffa032" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="farol" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffbe5a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ff9632" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="marco"><rect width="720" height="230" rx="16"/></clipPath>
+    <!-- cuerpo pez: mismo polígono -12 segmentos- del portafolio. ondulación precalculada. -->
+    <path id="cuerpoA" d="M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z"><animate attributeName="d" values="M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.3 L-16.0 6.1 L-24.0 4.2 L-32.0 2.2 L-40.0 1.0 L-48.0 1.0 L-56.0 2.4 L-64.0 5.2 L-72.0 8.3 L-80.0 9.7 L-88.0 5.6 L-88.0 3.7 L-80.0 1.4 L-72.0 1.0 L-64.0 0.1 L-56.0 -1.8 L-48.0 -4.1 L-40.0 -5.7 L-32.0 -6.6 L-24.0 -7.0 L-16.0 -7.1 L-8.0 -6.2 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.6 L-16.0 6.7 L-24.0 5.0 L-32.0 2.6 L-40.0 0.6 L-48.0 -0.4 L-56.0 0.0 L-64.0 2.6 L-72.0 6.3 L-80.0 9.2 L-88.0 7.1 L-88.0 5.2 L-80.0 0.8 L-72.0 -1.0 L-64.0 -2.6 L-56.0 -4.1 L-48.0 -5.6 L-40.0 -6.2 L-32.0 -6.2 L-24.0 -6.2 L-16.0 -6.4 L-8.0 -5.9 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.8 L-16.0 7.4 L-24.0 6.0 L-32.0 3.7 L-40.0 1.2 L-48.0 -0.8 L-56.0 -1.5 L-64.0 -0.1 L-72.0 3.3 L-80.0 6.7 L-88.0 6.2 L-88.0 4.3 L-80.0 -1.6 L-72.0 -4.1 L-64.0 -5.2 L-56.0 -5.7 L-48.0 -5.9 L-40.0 -5.5 L-32.0 -5.1 L-24.0 -5.2 L-16.0 -5.8 L-8.0 -5.7 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.8 L-16.0 7.7 L-24.0 6.9 L-32.0 5.1 L-40.0 2.7 L-48.0 0.2 L-56.0 -1.7 L-64.0 -1.7 L-72.0 0.4 L-80.0 3.3 L-88.0 3.3 L-88.0 1.4 L-80.0 -5.0 L-72.0 -6.9 L-64.0 -6.8 L-56.0 -5.9 L-48.0 -4.9 L-40.0 -4.0 L-32.0 -3.7 L-24.0 -4.3 L-16.0 -5.5 L-8.0 -5.7 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.5 L-16.0 7.6 L-24.0 7.3 L-32.0 6.2 L-40.0 4.4 L-48.0 2.0 L-56.0 -0.5 L-64.0 -1.7 L-72.0 -1.2 L-80.0 0.2 L-88.0 -0.5 L-88.0 -2.4 L-80.0 -8.1 L-72.0 -8.6 L-64.0 -6.8 L-56.0 -4.6 L-48.0 -3.1 L-40.0 -2.3 L-32.0 -2.6 L-24.0 -3.9 L-16.0 -5.6 L-8.0 -5.9 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.2 L-16.0 7.1 L-24.0 7.0 L-32.0 6.6 L-40.0 5.7 L-48.0 4.1 L-56.0 1.8 L-64.0 -0.1 L-72.0 -1.0 L-80.0 -1.4 L-88.0 -3.7 L-88.0 -5.6 L-80.0 -9.7 L-72.0 -8.3 L-64.0 -5.2 L-56.0 -2.4 L-48.0 -1.0 L-40.0 -1.0 L-32.0 -2.2 L-24.0 -4.2 L-16.0 -6.1 L-8.0 -6.3 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.9 L-16.0 6.4 L-24.0 6.2 L-32.0 6.2 L-40.0 6.2 L-48.0 5.6 L-56.0 4.1 L-64.0 2.6 L-72.0 1.0 L-80.0 -0.8 L-88.0 -5.2 L-88.0 -7.1 L-80.0 -9.2 L-72.0 -6.3 L-64.0 -2.6 L-56.0 -0.0 L-48.0 0.4 L-40.0 -0.6 L-32.0 -2.6 L-24.0 -5.0 L-16.0 -6.7 L-8.0 -6.6 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.7 L-16.0 5.8 L-24.0 5.2 L-32.0 5.1 L-40.0 5.5 L-48.0 5.9 L-56.0 5.7 L-64.0 5.2 L-72.0 4.1 L-80.0 1.6 L-88.0 -4.3 L-88.0 -6.2 L-80.0 -6.7 L-72.0 -3.3 L-64.0 0.1 L-56.0 1.5 L-48.0 0.8 L-40.0 -1.2 L-32.0 -3.7 L-24.0 -6.0 L-16.0 -7.4 L-8.0 -6.8 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.7 L-16.0 5.5 L-24.0 4.3 L-32.0 3.7 L-40.0 4.0 L-48.0 4.9 L-56.0 5.9 L-64.0 6.8 L-72.0 6.9 L-80.0 5.0 L-88.0 -1.4 L-88.0 -3.3 L-80.0 -3.3 L-72.0 -0.4 L-64.0 1.7 L-56.0 1.7 L-48.0 -0.2 L-40.0 -2.7 L-32.0 -5.1 L-24.0 -6.9 L-16.0 -7.7 L-8.0 -6.8 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z" dur="1.4s" repeatCount="indefinite"/></path>
+    <path id="cuerpoB" d="M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z"><animate attributeName="d" values="M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.3 L-16.0 6.1 L-24.0 4.2 L-32.0 2.2 L-40.0 1.0 L-48.0 1.0 L-56.0 2.4 L-64.0 5.2 L-72.0 8.3 L-80.0 9.7 L-88.0 5.6 L-88.0 3.7 L-80.0 1.4 L-72.0 1.0 L-64.0 0.1 L-56.0 -1.8 L-48.0 -4.1 L-40.0 -5.7 L-32.0 -6.6 L-24.0 -7.0 L-16.0 -7.1 L-8.0 -6.2 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.6 L-16.0 6.7 L-24.0 5.0 L-32.0 2.6 L-40.0 0.6 L-48.0 -0.4 L-56.0 0.0 L-64.0 2.6 L-72.0 6.3 L-80.0 9.2 L-88.0 7.1 L-88.0 5.2 L-80.0 0.8 L-72.0 -1.0 L-64.0 -2.6 L-56.0 -4.1 L-48.0 -5.6 L-40.0 -6.2 L-32.0 -6.2 L-24.0 -6.2 L-16.0 -6.4 L-8.0 -5.9 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.8 L-16.0 7.4 L-24.0 6.0 L-32.0 3.7 L-40.0 1.2 L-48.0 -0.8 L-56.0 -1.5 L-64.0 -0.1 L-72.0 3.3 L-80.0 6.7 L-88.0 6.2 L-88.0 4.3 L-80.0 -1.6 L-72.0 -4.1 L-64.0 -5.2 L-56.0 -5.7 L-48.0 -5.9 L-40.0 -5.5 L-32.0 -5.1 L-24.0 -5.2 L-16.0 -5.8 L-8.0 -5.7 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.8 L-16.0 7.7 L-24.0 6.9 L-32.0 5.1 L-40.0 2.7 L-48.0 0.2 L-56.0 -1.7 L-64.0 -1.7 L-72.0 0.4 L-80.0 3.3 L-88.0 3.3 L-88.0 1.4 L-80.0 -5.0 L-72.0 -6.9 L-64.0 -6.8 L-56.0 -5.9 L-48.0 -4.9 L-40.0 -4.0 L-32.0 -3.7 L-24.0 -4.3 L-16.0 -5.5 L-8.0 -5.7 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.5 L-16.0 7.6 L-24.0 7.3 L-32.0 6.2 L-40.0 4.4 L-48.0 2.0 L-56.0 -0.5 L-64.0 -1.7 L-72.0 -1.2 L-80.0 0.2 L-88.0 -0.5 L-88.0 -2.4 L-80.0 -8.1 L-72.0 -8.6 L-64.0 -6.8 L-56.0 -4.6 L-48.0 -3.1 L-40.0 -2.3 L-32.0 -2.6 L-24.0 -3.9 L-16.0 -5.6 L-8.0 -5.9 L0.0 -4.0 Z;M0.0 4.0 L-8.0 6.2 L-16.0 7.1 L-24.0 7.0 L-32.0 6.6 L-40.0 5.7 L-48.0 4.1 L-56.0 1.8 L-64.0 -0.1 L-72.0 -1.0 L-80.0 -1.4 L-88.0 -3.7 L-88.0 -5.6 L-80.0 -9.7 L-72.0 -8.3 L-64.0 -5.2 L-56.0 -2.4 L-48.0 -1.0 L-40.0 -1.0 L-32.0 -2.2 L-24.0 -4.2 L-16.0 -6.1 L-8.0 -6.3 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.9 L-16.0 6.4 L-24.0 6.2 L-32.0 6.2 L-40.0 6.2 L-48.0 5.6 L-56.0 4.1 L-64.0 2.6 L-72.0 1.0 L-80.0 -0.8 L-88.0 -5.2 L-88.0 -7.1 L-80.0 -9.2 L-72.0 -6.3 L-64.0 -2.6 L-56.0 -0.0 L-48.0 0.4 L-40.0 -0.6 L-32.0 -2.6 L-24.0 -5.0 L-16.0 -6.7 L-8.0 -6.6 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.7 L-16.0 5.8 L-24.0 5.2 L-32.0 5.1 L-40.0 5.5 L-48.0 5.9 L-56.0 5.7 L-64.0 5.2 L-72.0 4.1 L-80.0 1.6 L-88.0 -4.3 L-88.0 -6.2 L-80.0 -6.7 L-72.0 -3.3 L-64.0 0.1 L-56.0 1.5 L-48.0 0.8 L-40.0 -1.2 L-32.0 -3.7 L-24.0 -6.0 L-16.0 -7.4 L-8.0 -6.8 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.7 L-16.0 5.5 L-24.0 4.3 L-32.0 3.7 L-40.0 4.0 L-48.0 4.9 L-56.0 5.9 L-64.0 6.8 L-72.0 6.9 L-80.0 5.0 L-88.0 -1.4 L-88.0 -3.3 L-80.0 -3.3 L-72.0 -0.4 L-64.0 1.7 L-56.0 1.7 L-48.0 -0.2 L-40.0 -2.7 L-32.0 -5.1 L-24.0 -6.9 L-16.0 -7.7 L-8.0 -6.8 L0.0 -4.0 Z;M0.0 4.0 L-8.0 5.9 L-16.0 5.6 L-24.0 3.9 L-32.0 2.6 L-40.0 2.3 L-48.0 3.1 L-56.0 4.6 L-64.0 6.8 L-72.0 8.6 L-80.0 8.1 L-88.0 2.4 L-88.0 0.5 L-80.0 -0.2 L-72.0 1.2 L-64.0 1.7 L-56.0 0.5 L-48.0 -2.0 L-40.0 -4.4 L-32.0 -6.2 L-24.0 -7.3 L-16.0 -7.6 L-8.0 -6.5 L0.0 -4.0 Z" dur="1.4s" begin="-0.55s" repeatCount="indefinite"/></path>
+  </defs>
+
+  <g clip-path="url(#marco)">
+    <rect width="720" height="230" fill="url(#agua)"/>
+    <rect width="720" height="230" fill="url(#calido)"/>
+
+    <g fill="none" stroke="#e1f7ff" stroke-width="1.5">
+      <ellipse cx="560" cy="70" rx="30" ry="19" opacity=".3">
+        <animate attributeName="rx" values="4;90" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="2.5;56" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".6;0" dur="4.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="640" cy="165" rx="30" ry="19" opacity=".3">
+        <animate attributeName="rx" values="4;80" dur="4.5s" begin="-1.5s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="2.5;50" dur="4.5s" begin="-1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".6;0" dur="4.5s" begin="-1.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="470" cy="180" rx="30" ry="19" opacity=".3">
+        <animate attributeName="rx" values="4;70" dur="4.5s" begin="-3s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="2.5;44" dur="4.5s" begin="-3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".6;0" dur="4.5s" begin="-3s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <circle cx="665" cy="48" r="46" fill="url(#farol)">
+      <animate attributeName="r" values="40;52;40" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="665" cy="48" r="11" fill="#5a3216"/>
+    <circle cx="665" cy="48" r="8" fill="#ffd58a"/>
+
+    <g>
+      <animateMotion dur="18s" begin="0s" repeatCount="indefinite" rotate="auto" path="M500 125 C560 45 690 70 660 140 S470 210 500 125 Z"/>
+      <g transform="scale(1.0)">
+        <use href="#cuerpoA" transform="translate(3 5)" fill="#02142a" opacity=".22"/>
+        <use href="#cuerpoA" fill="#ff6a1f" opacity=".95"/>
+        <circle cx="-24.0" cy="-1.67" r="3.2" fill="#fff1dc"><animate attributeName="cy" values="-1.67;-1.43;-0.64;0.39;1.28;1.67;1.43;0.64;-0.39;-1.28;-1.67" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle><circle cx="-48.0" cy="0.53" r="3.2" fill="#fff1dc"><animate attributeName="cy" values="0.53;-1.52;-2.99;-3.32;-2.38;-0.53;1.52;2.99;3.32;2.38;0.53" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <g>
+      <animateMotion dur="23s" begin="-9s" repeatCount="indefinite" rotate="auto" path="M505 70 C575 28 635 115 570 170 S445 115 505 70 Z"/>
+      <g transform="scale(0.9)">
+        <use href="#cuerpoB" transform="translate(3 5)" fill="#02142a" opacity=".22"/>
+        <use href="#cuerpoB" fill="#ffd27a" opacity=".95"/>
+        <circle cx="-16.0" cy="-1.00" r="3.2" fill="#ff8a3d"><animate attributeName="cy" values="-1.00;-0.51;0.17;0.79;1.11;1.00;0.51;-0.17;-0.79;-1.11;-1.00" dur="1.4s" begin="-0.55s" repeatCount="indefinite"/></circle><circle cx="-40.0" cy="-1.07" r="3.2" fill="#ff8a3d"><animate attributeName="cy" values="-1.07;-2.39;-2.79;-2.13;-0.66;1.07;2.39;2.79;2.13;0.66;-1.07" dur="1.4s" begin="-0.55s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <g>
+      <animateMotion dur="26s" begin="-14s" repeatCount="indefinite" rotate="auto" path="M560 195 C640 215 710 150 650 110 S500 150 560 195 Z"/>
+      <g transform="scale(0.8)">
+        <use href="#cuerpoA" transform="translate(3 5)" fill="#02142a" opacity=".22"/>
+        <use href="#cuerpoA" fill="#fff0e0" opacity=".95"/>
+        <circle cx="-24.0" cy="-1.67" r="3.2" fill="#ff5a2a"><animate attributeName="cy" values="-1.67;-1.43;-0.64;0.39;1.28;1.67;1.43;0.64;-0.39;-1.28;-1.67" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle><circle cx="-56.0" cy="2.55" r="3.2" fill="#ff5a2a"><animate attributeName="cy" values="2.55;0.31;-2.04;-3.62;-3.81;-2.55;-0.31;2.04;3.62;3.81;2.55" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+
+    <text x="40" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="300" fill="#f6edd3">My portfolio</text>
+    <text x="40" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" font-weight="300" fill="#f6edd3">is a pond</text>
+    <text x="40" y="164" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#f6edd3" opacity=".88">Step in, move your cursor and feed the fish.</text>
+
+    <g>
+      <rect x="40" y="182" width="124" height="30" rx="15" fill="#ffb454"/>
+      <rect x="40" y="182" width="124" height="30" rx="15" fill="none" stroke="#ffb454" stroke-width="2">
+        <animate attributeName="opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-width" values="1;7;1" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="102" y="202" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#0a2538">Dive in  →</text>
+    </g>
+  </g>
+</svg>

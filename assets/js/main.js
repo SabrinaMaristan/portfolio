@@ -11,7 +11,7 @@ const TEXTOS =
     linea: 'Una línea sobre qué es y qué hiciste.',
     sobre: 'Soy estudiante de Tecnologías de la Información con un gran interés en el desarrollo de software, la resolución de problemas y el aprendizaje continuo. Tengo experiencia en proyectos académicos de desarrollo web, programación, gestión de bases de datos y entornos de servidores. Desde 2025 también trabajo por proyecto como diseñadora gráfica para Garden Club Paysandú, creando afiches y materiales digitales para eventos y comunicación institucional. Motivada y adaptable, con ganas de aportar a proyectos innovadores mientras amplío mis habilidades técnicas y profesionales.',
     hint: 'Toca el agua para alimentar a los peces.',
-    subtitulo: 'Estudiante de TI | Desarrolladora web y diseñadora gráfica'
+    subtitulo: 'Estudiante de TI | Desarrolladora web | Diseñadora gráfica'
   },
   en:
   {
@@ -21,7 +21,7 @@ const TEXTOS =
     linea: 'One line about what it is and what you did.',
     sobre: 'I am an Information Technology student with a strong interest in software development, problem solving and continuous learning. Experience in academic projects involving web development, programming, database management and server environments. Since 2025, I have also worked as a project-based graphic designer for Garden Club Paysandú, creating posters and digital materials for events and institutional communications. Motivated and adaptable, eager to contribute to innovative projects while expanding technical and professional skills.',
     hint: 'Tap the water to feed the fish.',
-    subtitulo: 'IT Student | Web Developer & Graphic Designer'
+    subtitulo: 'IT Student | Web Developer | Graphic Designer'
   }
 };
 
